@@ -1,5 +1,6 @@
 ---
 name: uisight
+license: MIT
 description: >-
   Measure and audit web/responsive UIs with uisight — contrast, touch targets,
   overflow, theme drift, and WCAG findings as text. Use when checking a web UI
